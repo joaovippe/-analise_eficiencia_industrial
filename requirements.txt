@@ -1,0 +1,8 @@
+pandas #Tratamento e análise de dados.
+numpy #Cálculos numéricos e estatísticos.
+matplotlib #Criação de gráficos.
+seaborn #Visualizações estatísticas.
+plotly #Gráficos interativos.
+openpyxl #Manipulação de arquivos Excel.
+jupyter #Desenvolvimento de notebooks.
+ipykernel #Execução de Python nos notebooks.
